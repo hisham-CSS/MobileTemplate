@@ -1,0 +1,35 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" 
+         xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         engine="UnityEngine.UIElements" 
+         editor="UnityEditor.UIElements" 
+         noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" 
+         editor-extension-mode="False">
+    
+    <!-- Main Menu Screen -->
+    <ui:VisualElement name="MainMenuScreen" class="screen flex-column flex-center p-lg">
+        
+        <!-- Header -->
+        <ui:VisualElement class="flex-column flex-center m-xl">
+            <ui:Label text="Mobile UI Template" class="text-h1 text-center" />
+            <ui:Label text="Built with UI Toolkit" class="text-body text-secondary text-center" />
+        </ui:VisualElement>
+        
+        <!-- Button Group -->
+        <ui:VisualElement name="ButtonGroup" class="button-group flex-column" 
+                         style="width: 80%; max-width: 400px;">
+            
+            <ui:Button name="PlayButton" text="Play" class="btn btn-primary btn-lg m-sm" />
+            <ui:Button name="SettingsButton" text="Settings" class="btn btn-secondary btn-lg m-sm" />
+            <ui:Button name="ShopButton" text="Shop" class="btn btn-outline btn-lg m-sm" />
+            <ui:Button name="QuitButton" text="Quit" class="btn btn-ghost m-sm" />
+            
+        </ui:VisualElement>
+        
+        <!-- Footer -->
+        <ui:VisualElement class="flex-row flex-center m-xl">
+            <ui:Label text="Version 1.0.0" class="text-caption" />
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

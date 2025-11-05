@@ -1,0 +1,105 @@
+/* 
+ * UI Toolkit Mobile Template - Text Styles
+ * Typography system
+ */
+
+/* Headings */
+.text-h1 {
+    font-size: var(--font-size-4xl);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.text-h2 {
+    font-size: var(--font-size-3xl);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.text-h3 {
+    font-size: var(--font-size-2xl);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.text-h4 {
+    font-size: var(--font-size-xl);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+/* Body text */
+.text-body {
+    font-size: var(--font-size-base);
+    color: var(--color-text-primary);
+}
+
+.text-body-sm {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-primary);
+}
+
+.text-body-lg {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-primary);
+}
+
+/* Caption/small text */
+.text-caption {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-secondary);
+}
+
+/* Text colors */
+.text-primary {
+    color: var(--color-text-primary);
+}
+
+.text-secondary {
+    color: var(--color-text-secondary);
+}
+
+.text-disabled {
+    color: var(--color-text-disabled);
+}
+
+.text-success {
+    color: var(--color-success);
+}
+
+.text-warning {
+    color: var(--color-warning);
+}
+
+.text-error {
+    color: var(--color-error);
+}
+
+.text-info {
+    color: var(--color-info);
+}
+
+.text-white {
+    color: rgb(255, 255, 255);
+}
+
+/* Text styles */
+.text-bold {
+    -unity-font-style: bold;
+}
+
+.text-italic {
+    -unity-font-style: italic;
+}
+
+/* Label styles */
+.label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xs);
+    -unity-font-style: bold;
+}

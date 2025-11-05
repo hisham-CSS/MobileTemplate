@@ -1,0 +1,27 @@
+/* 
+ * UI Toolkit Mobile Template - Default Theme
+ * Light theme colors and overrides
+ */
+
+.theme-default {
+    --color-background: rgb(255, 255, 255);
+    --color-surface: rgb(249, 250, 251);
+    --color-border: rgb(229, 231, 235);
+    --color-text-primary: rgb(17, 24, 39);
+    --color-text-secondary: rgb(107, 114, 128);
+    --color-text-disabled: rgb(156, 163, 175);
+}
+
+.theme-default .card {
+    background-color: rgb(255, 255, 255);
+    border-color: var(--color-border);
+    border-width: 1px;
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.theme-default .divider {
+    background-color: var(--color-border);
+    height: 1px;
+    margin: var(--spacing-md) 0;
+}

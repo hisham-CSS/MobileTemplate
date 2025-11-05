@@ -1,0 +1,35 @@
+/* 
+ * UI Toolkit Mobile Template - Dark Theme
+ * Dark theme colors and overrides
+ */
+
+.theme-dark {
+    --color-background: rgb(17, 24, 39);
+    --color-surface: rgb(31, 41, 55);
+    --color-border: rgb(55, 65, 81);
+    --color-text-primary: rgb(243, 244, 246);
+    --color-text-secondary: rgb(156, 163, 175);
+    --color-text-disabled: rgb(107, 114, 128);
+}
+
+.theme-dark .card {
+    background-color: rgb(31, 41, 55);
+    border-color: var(--color-border);
+    border-width: 1px;
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.theme-dark .divider {
+    background-color: var(--color-border);
+    height: 1px;
+    margin: var(--spacing-md) 0;
+}
+
+.theme-dark .btn-ghost {
+    color: var(--color-text-primary);
+}
+
+.theme-dark .btn-ghost:hover {
+    background-color: rgb(55, 65, 81);
+}

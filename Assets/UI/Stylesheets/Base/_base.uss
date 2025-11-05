@@ -1,0 +1,116 @@
+/* 
+ * UI Toolkit Mobile Template - Base Styles
+ * Common base styles and resets
+ */
+
+/* Root element */
+.root {
+    flex-grow: 1;
+    background-color: var(--color-background);
+}
+
+/* Screen container */
+.screen {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+}
+
+/* Safe area container - respects device notches */
+.safe-area {
+    flex-grow: 1;
+}
+
+/* Common layout utilities */
+.flex-row {
+    flex-direction: row;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-center {
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-grow {
+    flex-grow: 1;
+}
+
+.flex-shrink {
+    flex-shrink: 1;
+}
+
+/* Spacing utilities */
+.p-xs { padding: var(--spacing-xs); }
+.p-sm { padding: var(--spacing-sm); }
+.p-md { padding: var(--spacing-md); }
+.p-lg { padding: var(--spacing-lg); }
+.p-xl { padding: var(--spacing-xl); }
+
+.m-xs { margin: var(--spacing-xs); }
+.m-sm { margin: var(--spacing-sm); }
+.m-md { margin: var(--spacing-md); }
+.m-lg { margin: var(--spacing-lg); }
+.m-xl { margin: var(--spacing-xl); }
+
+/* Width/Height utilities */
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+
+/* Display utilities */
+.hidden {
+    display: none;
+}
+
+.visible {
+    display: flex;
+}
+
+/* Text alignment */
+.text-left {
+    -unity-text-align: upper-left;
+}
+
+.text-center {
+    -unity-text-align: middle-center;
+}
+
+.text-right {
+    -unity-text-align: upper-right;
+}
+
+/* Border utilities */
+.border {
+    border-width: 1px;
+    border-color: var(--color-border);
+}
+
+.rounded-sm { border-radius: var(--radius-sm); }
+.rounded-md { border-radius: var(--radius-md); }
+.rounded-lg { border-radius: var(--radius-lg); }
+.rounded-xl { border-radius: var(--radius-xl); }
+.rounded-full { border-radius: var(--radius-full); }
+
+/* Background utilities */
+.bg-surface {
+    background-color: var(--color-surface);
+}
+
+.bg-primary {
+    background-color: var(--color-primary);
+}
+
+/* Overlay for modals/popups */
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    align-items: center;
+    justify-content: center;
+}

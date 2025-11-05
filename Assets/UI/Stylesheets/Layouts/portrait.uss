@@ -1,0 +1,57 @@
+/* 
+ * UI Toolkit Mobile Template - Portrait Layout
+ * Styles specific to portrait orientation
+ */
+
+.portrait .navigation-bar {
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    padding: var(--spacing-md);
+}
+
+.portrait .content-area {
+    flex-direction: column;
+    padding: var(--spacing-md);
+}
+
+.portrait .sidebar {
+    width: 100%;
+    height: auto;
+    border-right-width: 0;
+    border-bottom-width: 1px;
+}
+
+.portrait .main-content {
+    width: 100%;
+}
+
+/* Portrait-specific grid */
+.portrait .grid-container {
+    flex-direction: column;
+}
+
+.portrait .grid-item {
+    width: 100%;
+    margin-bottom: var(--spacing-md);
+}
+
+/* Portrait header */
+.portrait .header {
+    padding: var(--spacing-md);
+}
+
+.portrait .header-title {
+    font-size: var(--font-size-2xl);
+}
+
+/* Portrait buttons */
+.portrait .button-group {
+    flex-direction: column;
+    width: 100%;
+}
+
+.portrait .button-group .btn {
+    width: 100%;
+    margin-bottom: var(--spacing-sm);
+}

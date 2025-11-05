@@ -1,0 +1,84 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" 
+         xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         engine="UnityEngine.UIElements" 
+         editor="UnityEditor.UIElements" 
+         noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" 
+         editor-extension-mode="False">
+    
+    <!-- Settings Screen -->
+    <ui:VisualElement name="SettingsScreen" class="screen flex-column p-lg">
+        
+        <!-- Header with Back Button -->
+        <ui:VisualElement class="header flex-row" style="align-items: center; margin-bottom: 24px;">
+            <ui:Button name="BackButton" text="← Back" class="btn btn-ghost" />
+            <ui:Label text="Settings" class="text-h2 flex-grow text-center" style="margin: 0;" />
+            <ui:VisualElement style="width: 80px;" />
+        </ui:VisualElement>
+        
+        <!-- Settings Content -->
+        <ui:ScrollView class="flex-grow">
+            
+            <!-- Audio Settings Card -->
+            <ui:VisualElement class="card m-md">
+                <ui:Label text="Audio" class="text-h3" />
+                
+                <ui:VisualElement class="m-sm">
+                    <ui:Label text="Master Volume" class="label" />
+                    <ui:Slider name="MasterVolumeSlider" low-value="0" high-value="100" value="80" 
+                              style="flex-grow: 1;" />
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="m-sm">
+                    <ui:Label text="Music Volume" class="label" />
+                    <ui:Slider name="MusicVolumeSlider" low-value="0" high-value="100" value="70" 
+                              style="flex-grow: 1;" />
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="m-sm">
+                    <ui:Label text="SFX Volume" class="label" />
+                    <ui:Slider name="SFXVolumeSlider" low-value="0" high-value="100" value="90" 
+                              style="flex-grow: 1;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+            <!-- Display Settings Card -->
+            <ui:VisualElement class="card m-md">
+                <ui:Label text="Display" class="text-h3" />
+                
+                <ui:VisualElement class="flex-row m-sm" style="justify-content: space-between; align-items: center;">
+                    <ui:Label text="Dark Mode" class="label" style="margin: 0;" />
+                    <ui:Toggle name="DarkModeToggle" />
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="flex-row m-sm" style="justify-content: space-between; align-items: center;">
+                    <ui:Label text="Fullscreen" class="label" style="margin: 0;" />
+                    <ui:Toggle name="FullscreenToggle" value="true" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+            <!-- Gameplay Settings Card -->
+            <ui:VisualElement class="card m-md">
+                <ui:Label text="Gameplay" class="text-h3" />
+                
+                <ui:VisualElement class="flex-row m-sm" style="justify-content: space-between; align-items: center;">
+                    <ui:Label text="Vibration" class="label" style="margin: 0;" />
+                    <ui:Toggle name="VibrationToggle" value="true" />
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="flex-row m-sm" style="justify-content: space-between; align-items: center;">
+                    <ui:Label text="Notifications" class="label" style="margin: 0;" />
+                    <ui:Toggle name="NotificationsToggle" value="true" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+        </ui:ScrollView>
+        
+        <!-- Action Buttons -->
+        <ui:VisualElement class="button-group flex-row m-md" style="justify-content: center;">
+            <ui:Button name="ResetButton" text="Reset to Defaults" class="btn btn-outline m-sm" />
+            <ui:Button name="SaveButton" text="Save" class="btn btn-primary m-sm" />
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>
